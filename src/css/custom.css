@@ -610,6 +610,28 @@ div[class*='announcementBar'] a {
   .hero__subtitle {
     font-size: 1.125rem;
   }
+
+  /* Mobile Sidebar Fix - Full height */
+  .navbar-sidebar {
+    height: 100vh !important;
+    max-height: 100vh !important;
+    overflow-y: auto !important;
+  }
+
+  .navbar-sidebar__items {
+    height: calc(100vh - var(--ifm-navbar-height)) !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+  }
+
+  .navbar-sidebar__item {
+    max-height: none !important;
+  }
+
+  .menu {
+    overflow-y: auto !important;
+    max-height: none !important;
+  }
 }
 
 @media (max-width: 576px) {

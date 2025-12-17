@@ -66,13 +66,6 @@ const config: Config = {
       disableSwitch: false,
       respectPrefersColorScheme: false,
     },
-    announcementBar: {
-      id: 'announcement',
-      content: 'AgentOps v2.0 is here! Check out the <a href="/docs/whats-new">new features</a>',
-      backgroundColor: '#0066FF',
-      textColor: '#ffffff',
-      isCloseable: true,
-    },
     navbar: {
       title: 'AgentOps',
       logo: {
